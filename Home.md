@@ -1,0 +1,6 @@
+2016-7-30：
+First day to create for learning tranformation from desktop GeoGraphy Logging ToolKit to HTML5 WellKit.
+The technologie used are:
+* JavaScript
+* Node.js + C++ addon
+* React.js
