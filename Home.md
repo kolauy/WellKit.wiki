@@ -4,3 +4,5 @@ The technologie used are:
 * JavaScript
 * Node.js + C++ addon
 * React.js
+
+So I need learn JavaScript, Node.js and React.js. Almost all of them.
