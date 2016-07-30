@@ -1,5 +1,4 @@
-2016-7-30：
-
+2016-7-30：<br/>
 First day to create for learning tranformation from desktop GeoGraphy Logging ToolKit to HTML5 WellKit.
 The technologie used are:
 * JavaScript
